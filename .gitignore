@@ -1,0 +1,23 @@
+@"
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Secrets & environment variables
+.env
+.env.*
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local data, logs, and temp uploads
+*.log
+tmp/
+uploads/
+"@ | Out-File -Encoding utf8 .gitignore
